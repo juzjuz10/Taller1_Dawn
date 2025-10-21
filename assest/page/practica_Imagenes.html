@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- meta datos-->
+<meta  charset="utf8"><!-- caracteres especiales, entonación-->
+<meta name="description" content="parctica html,css,js"><!-- descripción de la página-->
+<meta name="keywords" content="HTML,CSS,JS"><!-- palabras claves para busqueda -->
+<meta name="author" content="Juliana">
+<meta  http-equiv="refresh" content="10"> <!-- refrescar la pagina cada 10s-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- ajustarse a la pagina-->
+<title>Practica Imagenes </title>
+<link rel="icon" href="../img/Icon/Chansey.ico">
+
+</head>
+
+<body>
+<hr>
+<nav>
+		          <a href="../../index.html">Inicio</a> |
+            <a href="practica_Texto.html">Etiqueta de texto</a> |
+            <a href="https://sites.google.com/fiec.espol.edu.ec/burgospantajuliana/inicio" target="_blank">Builder (Google Site)</a> |
+            <a href="https://burgosjuliananasa.my.canva.site/" target="_blank">Canva</a> |
+            <a href="../IA/practica_Inteligencia.html">Inteligencia Artificial</a> |
+            <a href="practica_Listas.html">Listas</a> |
+            <a href="practica_Imagenes.html">Imágenes</a> |
+            <a href="practica_Audio.html">Audio</a> |
+            <a href="practica_Video.html">Video</a> |
+            <a href="practica_Tabla.html">Tabla</a> |
+            <a href="practica_CSS.html">CSS</a> |
+            <a href="../CopyPaste/index.html">Copy Paste</a> |
+            <a href="practica_Javascript.html">JavaScript</a> |
+            <a href="practica_Controles.html">Controles</a> |
+            <a href="practica_Formulario.html">Formulario</a> |
+            <a href="practica_Formulario2.html">Formulario2</a> |
+            <a href="practica_Menú_Horizontal.html">Menú Horizontal</a> |
+            <a href="practica_Menú_Vertical.html">Menú Vertical</a> |
+            <a href="practica_Cray.html">Crazy</a>
+	
+</nav>
+<hr>
+<main>
+<h1> Practica de Imagenes </h1>
+<!-- Frame pagina externa -->
+<iframe
+title="pagina externa"
+width="560"
+height="300"
+src="https://concepto.de/pagina-web/"
+>
+</iframe>
+
+
+<!-- Frame video de youtube -->
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yAtew9dZX_E?si=CqIS32XrrAvAGnM4" 
+title="YouTube video player" 
+frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<hr>
+
+<h3>Etiqueta IMG (básica Imagen local)</h3>
+<img
+src="../img/img_al1.jpg"
+width="560px"
+height="300px"
+alt="Imagen Taylor Swift">
+
+
+<h3>Etiqueta IMG (básica Imagen externa)</h3>
+<img
+src="https://www.pixelstalk.net/wp-content/uploads/2016/07/3840x2160-Images-Free-Download.jpg"
+width="560px"
+height="300px"
+alt="Imagen Taylor Swift">
+
+<hr>
+<img
+  src="../img/cloud.png"
+  alt="Fondo cloud"
+  usemap="#cloud"
+ >
+
+<map name="cloud">
+    <area target="" alt="servidor" title="servidor" href="../cloud/servidor.html" coords="693,38,823,205" shape="rect">
+    <area target="" alt="smartphone" title="smartphone" href="../cloud/smartphone.html" coords="82,644,191,559" shape="rect">
+    <area target="" alt="mini-servidor" title="mini-servidor" href="../cloud/miniservidor.html" coords="47,372,94,259" shape="rect">
+    <area target="" alt="laptop" title="laptop" href="../cloud/laptop.html" coords="620,738,491,604" shape="rect">
+    <area target="" alt="telefono" title="telefono" href="../cloud.telefono.html" coords="930,599,807,481,163,587,764,651,916,415,915,278,935,399,916,404,963,425" shape="rect">
+    <area target="" alt="computador de escritorio" title="computador de escritorio" href="../cloud/computadora.html" coords="417,83,509,182" shape="rect">
+</map>
+
+
+
+<hr>
+<h3>Imagen responsiva (Adaptable según las dimensiones de la pantalla)</h3>
+<picture>
+  <source media="(min-width: 650px)" srcset="../img/perrito1.jpg">
+  <source media="(min-width: 450px)" srcset="../img/perrito2.jpg">
+  <source media="(min-width: 300px)" srcset="../img/perrito3.jpg">
+  <source media="(min-width: 100px)" srcset="../img/perrito4.jpg">
+  <img src="../img/perrito4.jpg" alt="Imagen de un perrito" style="width:100%;">
+</picture>
+
+</main>
+
+
+
+
+<!-- Pie de pagina -->
+<hr>
+<footer>
+<p> Desarrollado por juliana</p>
+<p>
+<a href="mailto:juliburg@espol.edu.ec">Correo </a>  | 
+<a href="tel:+593995635088">Telefono </a>  |
+</p>
+<p>© 2025 - Pagina de practicas academicas | Espol</p>
+ 
+</footer>
+<hr>
+
+</body>
+</html>
+
+<!-- -->

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Meta datos -->
+    <meta charset="utf-8">
+    <meta name="description" content="practica html, css, js">
+    <meta name="keywords" content="HTML, CSS, JS">
+    <meta name="author" content="Juliana Burgos">
+    <meta http-equiv="refresh" content="10">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Práctica CSS - Juliana Burgos</title>
+    <link rel="icon" href="../img/Icon/Chansey.ico">
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="oswald">
+
+    <!-- Encabezado fijo -->
+    <header>
+                  <a href="../../index.html">Inicio</a> |
+            <a href="practica_Texto.html">Etiqueta de texto</a> |
+            <a href="https://sites.google.com/fiec.espol.edu.ec/burgospantajuliana/inicio" target="_blank">Builder (Google Site)</a> |
+            <a href="https://burgosjuliananasa.my.canva.site/" target="_blank">Canva</a> |
+            <a href="../IA/practica_Inteligencia.html">Inteligencia Artificial</a> |
+            <a href="practica_Listas.html">Listas</a> |
+            <a href="practica_Imagenes.html">Imágenes</a> |
+            <a href="practica_Audio.html">Audio</a> |
+            <a href="practica_Video.html">Video</a> |
+            <a href="practica_Tabla.html">Tabla</a> |
+            <a href="practica_CSS.html">CSS</a> |
+            <a href="../CopyPaste/index.html">Copy Paste</a> |
+            <a href="practica_Javascript.html">JavaScript</a> |
+            <a href="practica_Controles.html">Controles</a> |
+            <a href="practica_Formulario.html">Formulario</a> |
+            <a href="practica_Formulario2.html">Formulario2</a> |
+            <a href="practica_Menú_Horizontal.html">Menú Horizontal</a> |
+            <a href="practica_Menú_Vertical.html">Menú Vertical</a> |
+            <a href="practica_Cray.html">Crazy</a>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <h1 class="titulo">Práctica de CSS</h1>
+
+        <section>
+            <p>
+                CSS nos ayuda o sirve para dar estilo y diseño a nuestra página web.<br>
+                Para aplicarlo tenemos tres opciones:
+            </p>
+
+            <div class="comportamiento">
+                <p class="caja">1️En línea (código embebido dentro de las etiquetas HTML).</p>
+                <p class="caja">2️Interno (código dentro del &lt;style&gt; en la cabecera).</p>
+                <p class="caja">3️Externo (archivo .css enlazado con &lt;link&gt;).</p>
+            </div>
+        </section>
+
+        <!-- Modelo de cajas -->
+        <section>
+            <h2>Modelo de Caja</h2>
+            <div class="comportamiento">
+                <p class="caja">
+                    Modelo caja #1:<br>
+                    Todo elemento HTML se presenta en pantalla como una caja que tiene
+                    contenido, padding, borde y margen.
+                </p>
+                <p class="caja">
+                    Modelo caja #2:<br>
+                    Las cajas se pueden modificar con propiedades CSS como
+                    <code>margin</code>, <code>padding</code>, <code>border</code> y <code>width</code>.
+                </p>
+            </div>
+        </section>
+
+        <!-- Notas -->
+        <section class="Resalta">
+            <article>
+                <h4>Notas importantes:</h4>
+                <p>1️CSS se ejecuta de arriba hacia abajo, las reglas más recientes sobrescriben las anteriores.</p>
+                <p>2️Tener cuidado con el orden y la jerarquía de selectores.</p>
+                <p>3️Es recomendable aplicar un “reset” de márgenes y paddings antes de diseñar.</p>
+            </article>
+        </section>
+
+        <!-- Hipervínculos -->
+        <section>
+            <h2>Hipervínculos</h2>
+            <hr>
+            <h5>Abrir en nueva pestaña</h5>
+            <a href="practica_Audio.html" target="_blank">Abrir en una nueva pestaña</a>
+
+            <h5>Abrir en la misma pestaña</h5>
+            <a href="practica_Audio.html" target="_self">Abrir en la misma pestaña</a>
+
+            <h5>Abrir en nueva pestaña (modo seguro)</h5>
+            <a href="practica_Audio.html" target="_blank" rel="noopener noreferrer">
+                Abrir modo seguro
+            </a>
+        </section>
+
+        <!-- Botones -->
+        <section>
+            <hr>
+            <h2>Botones con estilo</h2>
+            <h6>Evento hover</h6>
+            <button>Presióname #1</button>
+            <button class="Btn">Presióname #2</button>
+        </section>
+
+        
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Desarrollado por <strong>Juliana Burgos</strong></p>
+        <p>
+            <a href="mailto:juliburg@espol.edu.ec">Correo</a> |
+            <a href="tel:+593995635088">Teléfono</a>
+        </p>
+        <p>© 2025 - Página de prácticas académicas | ESPOL</p>
+    </footer>
+
+</body>
+</html>
